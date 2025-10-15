@@ -1,0 +1,35 @@
+# API Keys
+.env
+
+# Output directories
+output/
+clips/
+manifests/
+metadata/
+cache/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.mp4
+*.mkv
+*.avi
+*.mov
+film_search_params.json
